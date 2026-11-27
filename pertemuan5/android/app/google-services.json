@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "295384005593",
+    "project_id": "projectgua-1e19d",
+    "storage_bucket": "projectgua-1e19d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:295384005593:android:4d07f755f992870da637c8",
+        "android_client_info": {
+          "package_name": "com.example.pert_5"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBsWOVwv9uidTVdcczmYwxv031pkka-fFk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
